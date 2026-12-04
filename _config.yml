@@ -18,7 +18,7 @@ author:
   twitter: AlirezaAstane
 
 # Set to the path of your CV once you add it, e.g. /assets/pdf/CV.pdf (leave empty to hide the link)
-cv: ""
+cv: /assets/pdf/CV.pdf
 
 permalink: /writing/:title/
 markdown: kramdown
@@ -51,4 +51,3 @@ exclude:
   - vendor
   - .vscode
   - .editorconfig
-  - assets/pdf/CV.pdf

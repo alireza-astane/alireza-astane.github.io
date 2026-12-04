@@ -6,6 +6,7 @@
     </div>
     <ul class="footer-links">
       <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+      {% if site.cv != "" %}<li><a href="{{ site.cv | relative_url }}">CV</a></li>{% endif %}
       <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
       <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a></li>
       <li><a href="https://x.com/{{ site.author.twitter }}">X</a></li>

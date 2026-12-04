@@ -10,7 +10,7 @@ math: true
 
 In 2003, Beggs and Plenz recorded slices of rat cortex and found something remarkable. Neural activity came in bursts, which they called **avalanches**, and the sizes of these bursts followed a power law with exponent close to $$3/2$$, their durations one close to $$2$$. These are exactly the exponents of a critical branching process, poised between dying out and exploding. That launched the influential **critical brain hypothesis**: perhaps the brain tunes itself to a critical point, where information transmission and dynamic range are optimal.
 
-But power laws are slippery. In a 2017 paper, *Neutral Theory and Scale-Free Neural Dynamics*, Martinello, Muñoz and collaborators argued that scale-free avalanches can appear **without** the network being critical at all. For our computational neuroscience course project at Sharif, a team of three of us set out to reproduce their model and its central claim.
+But power laws are slippery. In a 2017 paper, *Neutral Theory and Scale-Free Neural Dynamics*, Martinello, Muñoz and collaborators argued that scale-free avalanches can appear **without** the network being critical at all. For our computational neuroscience project at Sharif (Fall 2024, supervised by Dr. Saman Moghimi Araghi), a team of three of us set out to reproduce their model and its central claim.
 
 {% include figure.html src="/assets/media/neuro/graph.png" caption="The network: integrate-and-fire neurons on a sparse random (Erdős–Rényi) graph with mean degree 7.5." %}
 

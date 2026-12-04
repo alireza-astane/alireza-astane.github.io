@@ -8,4 +8,3 @@ node_modules
 .idea
 .vscode/*
 !.vscode/settings.json
-assets/pdf/CV.pdf
