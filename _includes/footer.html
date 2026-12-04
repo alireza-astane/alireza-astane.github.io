@@ -1,0 +1,16 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-name">{{ site.author.name }}</p>
+      <p class="muted small">Physics of complex systems · Paris</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+      <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a></li>
+      <li><a href="https://x.com/{{ site.author.twitter }}">X</a></li>
+      <li><a href="{{ '/feed.xml' | relative_url }}">RSS</a></li>
+    </ul>
+  </div>
+  <div class="wrap muted small footer-base">© {{ 'now' | date: '%Y' }} {{ site.author.name }} · Built with Jekyll, hosted on GitHub Pages.</div>
+</footer>

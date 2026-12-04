@@ -1,0 +1,8 @@
+{%- comment -%} usage: include video.html src="/assets/media/x/name" caption="..." ratio="16/9" wide=true {%- endcomment -%}
+<figure class="media{% if include.wide %} wide{% endif %}{% if include.plain %} plain{% endif %}">
+  <video class="loop" muted loop playsinline preload="none" poster="{{ include.src | append: '.jpg' | relative_url }}"
+    {% if include.ratio %}style="aspect-ratio:{{ include.ratio }}"{% endif %} aria-label="{{ include.alt | default: include.caption | strip_html | escape }}">
+    <source src="{{ include.src | append: '.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  {% if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>{% endif %}
+</figure>

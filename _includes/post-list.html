@@ -1,0 +1,10 @@
+<ul class="post-list">
+  {% assign lim = include.limit | default: 100 %}
+  {% for p in site.posts limit: lim %}
+  <li class="post-item reveal"><a href="{{ p.url | relative_url }}">
+    <span class="thumb"><img src="{{ p.thumb | relative_url }}" alt="" loading="lazy"></span>
+    <span><h3>{{ p.title }}</h3><p>{{ p.subtitle }}</p></span>
+    <span class="meta">{{ p.topic }}<br>{{ p.content | number_of_words | divided_by: 220 | at_least: 1 }} min read</span>
+  </a></li>
+  {% endfor %}
+</ul>

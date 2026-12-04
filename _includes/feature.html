@@ -1,0 +1,18 @@
+{% assign f = include.f %}
+<article class="feature reveal" id="{{ f.slug }}">
+  <div class="feature-media">
+    {% if f.video %}{% include video.html src=f.video caption=f.caption %}{% else %}{% include figure.html src=f.image caption=f.caption %}{% endif %}
+  </div>
+  <div class="feature-body">
+    <p class="kicker">{{ f.kicker }}</p>
+    <h3><a href="{{ f.article | relative_url }}">{{ f.title }}</a></h3>
+    <p>{{ f.blurb }}</p>
+    <ul class="metrics">{% for m in f.metrics %}<li><b>{{ m.n }}</b><span>{{ m.label }}</span></li>{% endfor %}</ul>
+    <ul class="tags">{% for t in f.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="{{ f.article | relative_url }}">Read the story</a>
+      <a class="btn btn-ghost" href="https://github.com/{{ site.author.github }}/{{ f.repo }}">Code</a>
+      {% if f.demo %}<a class="btn btn-ghost" href="{{ f.demo }}">Live demo</a>{% endif %}
+    </div>
+  </div>
+</article>

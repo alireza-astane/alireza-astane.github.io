@@ -1,0 +1,20 @@
+---
+layout: default
+title: Research & projects
+permalink: /research/
+---
+<div class="wrap">
+  <header class="page-head">
+    <p class="kicker">Research & projects</p>
+    <h1>From microswimmers to radio telescopes</h1>
+    <p class="lede">My work sits where statistical physics, soft matter and scientific computing meet. Below are the
+      main projects, each with a long-form article and fully reproducible code on GitHub.</p>
+  </header>
+  {% for f in site.data.projects.featured %}{% include feature.html f=f %}{% endfor %}
+</div>
+<section class="section" style="margin-top:72px">
+  <div class="wrap">
+    <div class="section-head"><h2>Other projects</h2><p>Experiments, course projects and software.</p></div>
+    <div class="cards">{% for c in site.data.projects.more %}{% include card.html c=c %}{% endfor %}</div>
+  </div>
+</section>

@@ -1,4 +1,62 @@
 ---
-layout: home
-# Index page
+layout: default
+body_class: home
 ---
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kicker">Physics of complex systems</p>
+      <h1>Simple rules,<br><em>surprising</em> physics.</h1>
+      <p class="lede">I'm Alireza Pourhassan Astane, a physicist who builds simulations to understand how collective behaviour
+        emerges: cells that swim without inertia, faults that slip in avalanches, neurons that fire in cascades. I care
+        just as much about the code: fast, tested and reproducible.</p>
+      <div class="hero-meta">
+        <span>MSc PCS · ICTP · SISSA · PoliTo · Sorbonne</span>
+        <span>BSc Physics · Sharif University of Technology</span>
+        <span>Paris</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="{{ '/research/' | relative_url }}">See my research</a>
+        <a class="btn btn-ghost" href="{{ '/writing/' | relative_url }}">Read the articles</a>
+        <a class="btn btn-ghost" href="https://github.com/{{ site.author.github }}">GitHub</a>
+      </div>
+    </div>
+    <figure class="hero-viz" aria-label="A live Bak–Tang–Wiesenfeld sandpile simulation">
+      <canvas id="sandpile"></canvas>
+      <figcaption><span><b>Live:</b> Bak–Tang–Wiesenfeld sandpile, one grain at a time</span><span>grains <b id="sp-grains">0</b> · avalanche <b id="sp-aval">0</b></span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Selected research</h2>
+      <p>Each project started as coursework or a bachelor project. I later rebuilt each one as a tested,
+        documented package so every figure can be reproduced.</p>
+    </div>
+    {% for f in site.data.projects.featured %}{% include feature.html f=f %}{% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>More projects</h2>
+      <a class="link-arrow" href="{{ '/research/' | relative_url }}">Everything</a>
+    </div>
+    <div class="cards">
+      {% for c in site.data.projects.more limit:3 %}{% include card.html c=c %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Writing</h2>
+      <a class="link-arrow" href="{{ '/writing/' | relative_url }}">All articles</a>
+    </div>
+    {% include post-list.html limit=4 %}
+  </div>
+</section>

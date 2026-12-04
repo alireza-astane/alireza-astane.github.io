@@ -1,0 +1,103 @@
+# Featured research — shown as large rows on the home page and the research page.
+featured:
+  - slug: swimmer
+    title: Microswimmers without inertia
+    kicker: Low-Reynolds hydrodynamics · optimal control
+    blurb: >-
+      How does a cell swim when there is no inertia to coast on? Starting from a five-bead 3D star swimmer
+      (bachelor project with Prof. M. R. Ejtehadi), I built a differentiable, GPU-ready Stokes solver and used it to find
+      the optimal stroke of an inextensible, lipid-like membrane, and to teach it chemotaxis.
+    video: /assets/media/swimmer/race
+    caption: Two membranes, same stroke size. The inextensible one swims about 4× further.
+    metrics:
+      - { n: "2–4×", label: more efficient when the membrane cannot stretch }
+      - { n: "~1000×", label: faster than the earlier solvers }
+      - { n: "87%", label: of ideal chemotaxis, using local rules only }
+    tags: [PyTorch, Stokes flow, autograd, optimisation]
+    article: /writing/microswimmers-without-inertia/
+    repo: star-swimmer-3d
+  - slug: earthquakes
+    title: Earthquakes, sandpiles and criticality
+    kicker: Statistical physics · BSc thesis
+    blurb: >-
+      Can the Gutenberg–Richter statistics of the Burridge–Knopoff fault model be understood as a sandpile? I reproduced
+      both classic Carlson–Langer papers with an event-driven solver, then showed why the mapping fails: velocity-weakening
+      friction acts as negative damping that amplifies slip pulses, and no static sandpile has that.
+    video: /assets/media/earthquakes/bk_event
+    caption: A great event. Slip pulses run outward from the epicentre and grow as they go.
+    metrics:
+      - { n: "b ≈ 0.92", label: Gutenberg–Richter exponent reproduced }
+      - { n: "10⁻¹² → 1", label: BK chains are chaotic; sandpiles are not }
+      - { n: "85", label: tests against exact results }
+    tags: [Numba, SOC, power laws, thesis]
+    article: /writing/earthquakes-and-sandpiles/
+    repo: burridge-knopoff-soc
+  - slug: radio
+    title: A campus radio telescope in software
+    kicker: Signal processing · high-performance computing
+    blurb: >-
+      From raw receiver voltages to an image of the sky: a real-time FX correlator with seven back ends (hand-written
+      AVX2 + OpenMP C, NumPy, PyTorch on CUDA), streaming over TCP, gain calibration, Earth-rotation synthesis imaging
+      and a simulated-annealing receiver layout for the Sharif campus.
+    image: /assets/media/radio/imaging.png
+    caption: Layout → u-v coverage → dirty beam → dirty image → CLEAN → true sky.
+    metrics:
+      - { n: "69 GFLOP/s", label: cache-blocked AVX2 kernel on a laptop CPU }
+      - { n: "9×", label: real time for 64 receivers on a T4 GPU }
+      - { n: "55", label: tests, every figure scripted }
+    tags: [C, AVX2, OpenMP, CUDA, interferometry]
+    article: /writing/campus-radio-telescope/
+    repo: radio-telescope-signal-processing
+  - slug: bike
+    title: Evolving bikes with a genetic algorithm
+    kicker: Evolutionary computation · batched physics
+    blurb: >-
+      A group project from an ICTP workshop that I rebuilt as a batched, torch.compile-able mass-spring physics engine:
+      a whole population of 256 bikes × 4 tracks is simulated as a handful of tensors. In 100 generations the best
+      bike goes from 132 m to 343 m.
+    video: /assets/media/bike/hero
+    caption: Champions of generations 1, 10, 30 and 97 on the same track.
+    metrics:
+      - { n: "132 → 343 m", label: best distance over 100 generations }
+      - { n: "288 vs 200 m", label: GA vs random search, same budget }
+      - { n: "5–8×", label: speed-up from torch.compile }
+    tags: [PyTorch, genetic algorithms, CI/CD, Docker]
+    article: /writing/evolving-bikes/
+    repo: ictp-2024-genetic-bike
+    demo: https://alireza-astane.github.io/ictp-2024-genetic-bike/player/
+
+# Smaller projects — shown as cards.
+more:
+  - title: Digital holography of a red blood cell
+    blurb: Quantitative phase imaging from a single off-axis hologram. Six phase-retrieval methods compared, numerical refocusing, 3D shape, volume and dry mass.
+    image: /assets/media/holography/final_result.png
+    tags: [optics, image processing]
+    article: /writing/holography-red-blood-cell/
+    repo: experimental-physics-data-analysis
+  - title: Neutral theory of neural avalanches
+    blurb: Reproducing Martinello et al. — scale-free avalanches in a network of integrate-and-fire neurons, and why they may come from neutral dynamics rather than criticality.
+    image: /assets/media/neuro/graph.png
+    tags: [neuroscience, stochastic processes]
+    article: /writing/neutral-theory-neural-avalanches/
+    repo: computational-neuroscience
+  - title: Thirteen ways to make a polymer
+    blurb: Freely-jointed, self-avoiding, worm-like, rotational-isomeric, bond-fluctuation, reptation and more, side by side, with their scaling laws.
+    video: /assets/media/polymers/SAW
+    tags: [biophysics, Monte Carlo]
+    article: /writing/polymer-toy-models/
+    repo: polymer-toy-models
+  - title: Generals & Campus Portal
+    blurb: A shogi-like board game with a computer opponent, and a client–server university portal. JavaFX, sockets, packaged installers for Windows and Linux.
+    video: /assets/media/java/generals
+    tags: [Java, JavaFX, sockets]
+    repo: advanced-programming-java-2022
+  - title: Molecular dynamics, Numba vs C++/LibTorch
+    blurb: The same Lennard-Jones simulation written twice, in Python with Numba and in C++ with LibTorch, to compare speed and ergonomics.
+    image: /assets/media/coursework/md_energy.png
+    tags: [C++, LibTorch, Numba]
+    repo: molecular-dynamics-numba-libtorch
+  - title: Sharif physics coursework
+    blurb: Computational physics (fractals, deposition, MD and Monte Carlo), complex systems, an N-body problem, the public-goods game and machine learning.
+    video: /assets/media/coursework/crystal
+    tags: [Python, simulation]
+    repo: sharif-physics-coursework

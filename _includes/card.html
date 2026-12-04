@@ -1,0 +1,16 @@
+{% assign c = include.c %}
+<article class="card reveal">
+  <div class="card-media{% if c.contain %} contain{% endif %}">
+    {% if c.video %}<video class="loop" muted loop playsinline preload="none" poster="{{ c.video | append: '.jpg' | relative_url }}" aria-hidden="true"><source src="{{ c.video | append: '.mp4' | relative_url }}" type="video/mp4"></video>
+    {% else %}<img src="{{ c.image | relative_url }}" alt="" loading="lazy">{% endif %}
+  </div>
+  <div class="card-body">
+    <h3><a href="{% if c.article %}{{ c.article | relative_url }}{% else %}https://github.com/{{ site.author.github }}/{{ c.repo }}{% endif %}">{{ c.title }}</a></h3>
+    <p>{{ c.blurb }}</p>
+    <ul class="tags">{% for t in c.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+    <div class="card-links">
+      {% if c.article %}<a href="{{ c.article | relative_url }}">Article</a>{% endif %}
+      <a href="https://github.com/{{ site.author.github }}/{{ c.repo }}">GitHub</a>
+    </div>
+  </div>
+</article>

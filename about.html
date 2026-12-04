@@ -1,0 +1,57 @@
+---
+layout: default
+title: About
+permalink: /about/
+---
+<div class="wrap">
+  <header class="page-head">
+    <p class="kicker">About</p>
+    <h1>Hi, I'm Alireza.</h1>
+  </header>
+  <div class="about-grid">
+    <div class="portrait"><img src="{{ '/assets/img/profile.jpg' | relative_url }}" alt="Portrait of Alireza Pourhassan Astane"></div>
+    <div class="prose">
+      <p class="lede">I'm a physicist in the <strong>Physics of Complex Systems</strong> master's programme, run jointly by
+        ICTP, SISSA, Politecnico di Torino and Sorbonne Université. I'm currently in Paris.</p>
+      <p>I'm drawn to systems where simple local rules produce rich collective behaviour: avalanches and power laws,
+        active matter, neural dynamics, evolution. My usual way in is to build the model myself, make it fast, test it
+        against everything that is known exactly, and then ask it questions.</p>
+      <p>Before the master's I studied physics at <strong>Sharif University of Technology</strong> in Tehran. There I worked
+        on four bachelor projects: microswimmers at low Reynolds number, earthquake models and self-organised criticality,
+        digital holography of red blood cells, and data processing for a campus radio telescope. Over the past year I've
+        returned to each of them and rebuilt it as a tested, documented, reproducible package.</p>
+      <div class="btn-row" style="margin:1.6em 0 2.4em">
+        <a class="btn btn-primary" href="mailto:{{ site.author.email }}">Get in touch</a>
+        {% if site.cv != "" %}<a class="btn btn-ghost" href="{{ site.cv | relative_url }}">Download CV</a>{% endif %}
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn</a>
+      </div>
+
+      <h2>Path so far</h2>
+      <ul class="timeline">
+        <li><span class="when">2025 – present</span><h3>MSc, Physics of Complex Systems</h3>
+          <p>ICTP · SISSA (Trieste) · Politecnico di Torino · Sorbonne Université (Paris)</p></li>
+        <li><span class="when">2024</span><h3>ICTP workshop (SMR 3696), Trieste</h3>
+          <p>A group project that became <a href="{{ '/writing/evolving-bikes/' | relative_url }}">Genetic Bike</a>.</p></li>
+        <li><span class="when">2023 – 2024</span><h3>Bachelor research projects, Sharif</h3>
+          <p>With Prof. M. R. Ejtehadi (microswimmers), Dr. S. Moghimi Araghi (earthquakes & SOC), Dr. N. Reihani (holography)
+            and Dr. R. Rezaee (radio telescope).</p></li>
+        <li><span class="when">2023</span><h3>Neuromatch Academy: Deep Learning</h3>
+          <p>An intensive three-week course, from PyTorch basics to transformers and reinforcement learning.</p></li>
+        <li><span class="when">2020 – 2025</span><h3>BSc Physics, Sharif University of Technology</h3>
+          <p>Computational physics, complex systems, statistical mechanics, biophysics, computational neuroscience.</p></li>
+        <li><span class="when">2020</span><h3>Iranian university entrance exam</h3>
+          <p>Ranked 481st of about 155,000 in mathematics & physics (top 0.3%).</p></li>
+      </ul>
+
+      <h2>Toolbox</h2>
+      <div class="skill-grid">
+        <div><b>Languages</b><span>Python, C/C++, Julia, Java, Bash, LaTeX</span></div>
+        <div><b>Scientific Python</b><span>NumPy, SciPy, PyTorch (autograd, torch.compile, CUDA), Numba, Matplotlib</span></div>
+        <div><b>Performance</b><span>AVX2/FMA SIMD, OpenMP, cache blocking, GPU batching, LibTorch</span></div>
+        <div><b>Methods</b><span>Stokes hydrodynamics, MD & Monte Carlo, event-driven simulation, power-law statistics, signal processing, optimisation</span></div>
+        <div><b>Engineering</b><span>pytest, GitHub Actions & GitLab CI, Docker, packaging, reproducible pipelines</span></div>
+        <div><b>Also</b><span>FastAPI/Django back ends, JavaFX, data pipelines</span></div>
+      </div>
+    </div>
+  </div>
+</div>
